@@ -1,0 +1,120 @@
+*{
+  padding: 0;
+  margin: 0;
+  color: rgba(240, 255, 255, 0.452);
+}
+html,body{
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.392);
+}
+.navbar{
+  display: flex;
+  gap: 10rem;
+  background-color: rgb(10, 10, 10);
+  width: 100%;
+  height: 3rem;
+  justify-content: center;
+  padding-top: 20px ;
+}
+
+.navlist{
+  display: flex;
+  gap:20px;
+}
+
+.navlist li{
+  list-style: none;
+}
+.body{
+  display: flex;
+}
+.sidebar{
+   width: 25%;
+   background-color:rgba(21, 22, 22, 0.886);
+   height: 90vh;
+   padding-top: 20px;
+   padding-left: 5px;
+}
+
+.sidebar h3{
+  padding-left: 2rem;
+}
+
+.mainbar{
+  width: 75%;
+  height: 90vh;
+  background-color: rgba(40, 40, 46, 0.81);
+  
+}
+
+.ready{
+  padding-left: 5%;
+  padding-top: 5%;
+}
+
+.tasks{
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-top: 3rem;
+  display: flex;
+  gap: 3rem;
+}
+
+.card{
+  border:1px solid black;
+  border-radius:1.03rem;
+  width: 200px;
+  height: 100px;
+  background-color: rgba(240, 255, 255, 0.916);
+}
+
+.card:hover{
+  scale: 1.1;
+}
+
+.card h3{
+  color: black;
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.bars{
+  margin-top: 3rem;
+  margin-left: 0.8rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.bar{
+  width: 95%;
+  background-color: rgba(0, 0, 0, 0.442);
+  border: 1px solid black;
+  height: 5rem;
+  border-radius: 5px;
+}
+
+.navigate{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  margin-left: 2%;
+  gap: 2rem;
+  margin-right: 2rem;
+  
+}
+
+.nav{
+  border:1px solid rgb(75, 93, 77);
+  height: 2.5rem;
+  text-align: center;
+  padding-top: 1rem;
+
+}
+
+.nav:hover{
+  background-color: black;
+  scale: 1.07;
+  color: whitesmoke;
+}
